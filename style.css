@@ -38,9 +38,9 @@ body {
 
 .flower-motion {
     position: absolute;
-    width: 32%;
+    width: 45%;
     bottom: 8%;
-    right: 25%;
+    right: 35%;
     transform-origin: bottom center;
     animation: gentleSway 4s ease-in-out infinite alternate;
 }
