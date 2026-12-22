@@ -9,10 +9,10 @@ body {
 }
 
 .garden {
-    position: relative;
-    width: 100%;
-    height: 100vh;
-    overflow: hidden;
+    position: absolute;
+    width: 85%;
+    bottom: 0;
+    left: 8%;
 }
 
 .background {
@@ -24,23 +24,23 @@ body {
 
 .flowers {
     position: absolute;
-    width: 65%;
+    width: 85%;
     bottom: 0;
-    left: 15%;
+    left: 8%;o
 }
 
 .woman {
     position: absolute;
-    width: 35%;
+    width: 48%;
     bottom: 0;
-    left: 10%;
+    left: 5%;
 }
 
 .flower-motion {
     position: absolute;
-    width: 25%;
-    bottom: 10%;
-    right: 15%;
+    width: 32%;
+    bottom: 8%;
+    right: 25%;
     transform-origin: bottom center;
     animation: gentleSway 4s ease-in-out infinite alternate;
 }
